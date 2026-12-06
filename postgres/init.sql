@@ -1,0 +1,3 @@
+CREATE DATABASE datawarehouse;
+CREATE DATABASE airflow;
+CREATE DATABASE mlflow;
