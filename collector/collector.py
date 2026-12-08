@@ -1,5 +1,3 @@
-"""Steam review parser, independent of HTTP handlers and database connections."""
-
 import asyncio
 import json
 import re
