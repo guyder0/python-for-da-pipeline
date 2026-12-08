@@ -40,7 +40,7 @@ def _parameters(trial):
     }
 
 
-def start_experiment(n_trials=20):
+def start_experiment(n_trials=10):
     return run_experiment(
         "tfidf_catboost", MODEL_NAME, TAGS, n_trials,
         build_model=_pipeline, suggest_params=_parameters,

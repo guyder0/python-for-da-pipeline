@@ -32,7 +32,7 @@ app = FastAPI(lifespan=lifespan)
 
 
 @app.post("/experiment/catboost")
-def experiment_catboost(n_trials: int = 20):
+def experiment_catboost(n_trials: int = 10):
     return start_catboost(n_trials=n_trials)
 
 
